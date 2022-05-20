@@ -9,3 +9,5 @@
 1. teste deinen Server indem Du Node startest und den Server mit dem entsprechenden Port aufrufst. Wenn Du dein Serverprogramm so implementiert hast, dass Du den Port (z.B. 8080) als Argument mitgeben kannst, sieht der Aufruf etwa so aus `node <PfadZumServerJsFile> 8080`
 1. wenn er läuft und die Herzchen kommen, sollte ein Client sich verbinden können
 1. damit dein Server weiterläuft, wenn Du das Terminal schließt, richte einen Deamon ein https://manual.uberspace.de/daemons-supervisord/
+
+Heroku ist einfacher, dafür sieht man auf uberspace hinter die Kulissen.
